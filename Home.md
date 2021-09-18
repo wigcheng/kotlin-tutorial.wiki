@@ -1,0 +1,5 @@
+Welcome to the kotlin-tutorial wiki!
+
+1. 注意var與val的差異
+val is read only variable
+var can read/write.
