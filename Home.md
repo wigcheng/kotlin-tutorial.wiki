@@ -15,8 +15,8 @@ If you need a singleton — a class that only has got one instance — you can d
 
 ex:
 
-class Demo{
-    companion object{
-        fun showDemo()    
-    }
-}
+class Demo{ <br>
+    companion object{ <br>
+        fun showDemo() <br>
+    } <br>
+} <br>
